@@ -3,8 +3,8 @@ GOFMT_FILES?=$$(find . -name '*.go')
 build: terraform-provider-lavinmq
 
 tools:
-	go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
-	go install github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs@latest
+	go install github.com/golangci/golangci-lint/cmd/golangci-lint@v1.64.8
+	go install github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs
 
 terraform-provider-lavinmq:
 	go build -o terraform-provider-lavinmq
